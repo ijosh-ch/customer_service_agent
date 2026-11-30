@@ -3,3 +3,6 @@
 .claude/settings.local.json
 *.apps.googleusercontent.com.json
 Project-2/AI Workspace Agent Suite.pdf
+.claude/model-policy.state.json
+graphify-out/
+.DS_Store

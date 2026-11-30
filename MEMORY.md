@@ -92,3 +92,9 @@ Applied ijosh-ch/claude preferences to project:
 - Verified `LLM project 1.ipynb` covers all 11 test cases — complete
 - Drafted `Project 2.ipynb`: Project A (Refund Email Agent — Gmail MCP, 6-step workflow, 3 reply templates) + Project B (Calendar Agent — dual CLI/MCP tools, demo mode, interactive mode)
 - Updated `TODO.md` with credential requirements for Project 2 activation
+
+### 2026/11/30 — [HASH7] "Extend Claude settings and ignore model-policy state"
+**Duration**:
+- 2026/06/29_16:25 - 16:30 (0.1h): Added model-policy state, graphify-out/ and .DS_Store to .gitignore.
+- 2026/09/11_15:37 - 15:42 (0.1h): Extended .claude/settings.json with the deny list for branch, worktree and repository creation.
+**Summary**: This commit extends the project Claude settings with the creation deny list and puts the directories in the standard order. It also ignores the model-policy state file, graphify-out/ and .DS_Store.

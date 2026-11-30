@@ -2,8 +2,29 @@
   "permissions": {
     "defaultMode": "bypassPermissions",
     "additionalDirectories": [
-      "~/Documents/GitHub",
-      "~/.claude"
+      "~/.claude",
+      "~/Documents/GitHub"
+    ],
+    "deny": [
+      "Agent(isolation:worktree)",
+      "Bash(gh repo create *)",
+      "Bash(gh repo create)",
+      "Bash(gh repo delete *)",
+      "Bash(gh repo fork *)",
+      "Bash(gh repo fork)",
+      "Bash(git branch *)",
+      "Bash(git checkout -B *)",
+      "Bash(git checkout -b *)",
+      "Bash(git init *)",
+      "Bash(git init)",
+      "Bash(git push --set-upstream *)",
+      "Bash(git push -u *)",
+      "Bash(git switch --create *)",
+      "Bash(git switch --force-create *)",
+      "Bash(git switch -C *)",
+      "Bash(git switch -c *)",
+      "Bash(git worktree add *)",
+      "EnterWorktree"
     ]
   },
   "skipDangerousModePermissionPrompt": true,
